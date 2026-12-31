@@ -1,0 +1,12 @@
+*
+!/.gitignore
+!/*.py
+!/requirements.txt
+!/*.md
+!/LICENSE
+!/preview.png
+!/demo-before.png
+!/demo-after.png
+!/.github/
+!/.github/workflows/
+!/.github/workflows/tests.yml
