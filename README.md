@@ -1,5 +1,11 @@
 # PhotoPair
 
+## [PhotoPair Archive 0.3 — Фотоархив](ARCHIVE.md)
+
+Run **python archive.py** after installing the dependencies below. Browse local photos, tag cases, compare similar images and quarantine byte-verified duplicates. [Инструкция на русском и English guide](ARCHIVE.md).
+
+## Paired editor
+
 Offline Windows workstation for comparing a pair of photographs. Built for a plastic surgery photography workflow. Russian interface, English export labels. Version 0.2.0 is a prototype for synthetic or authorized evaluation data.
 
 ![Registration of a synthetic test pattern](preview.png)
@@ -39,4 +45,5 @@ Build on Windows with the virtual environment active.
 python -m pip install pyinstaller
 python -m PyInstaller --windowed --onedir --collect-data cv2 --name PhotoPair photopair.py
 ```
+
 
